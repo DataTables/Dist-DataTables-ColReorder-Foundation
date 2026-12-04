@@ -1,4 +1,4 @@
-/*! ColReorder Foundation styling 3.1.2 for DataTables
+/*! ColReorder Foundation styling 3.1.3 for DataTables
  * Copyright (c) SpryMedia Ltd - datatables.net/license
  */
 
